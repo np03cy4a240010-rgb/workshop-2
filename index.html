@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amisha Prajapati Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="hero">
+    <video autoplay muted loop id="video-background">
+        <source src="https://www.pexels.com/download/video/34725759.mp4" type="video/mp4">
+    </video>
+
+    <nav class="navbar-container">
+        <h1 class="me">AMISHA PRAJAPATI</h1>
+        <div style="display:flex; align-items:center;">
+            <ul class="navbar">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section id="about">
+        <h2 class="mid">ABOUT ME</h2>
+        <img src="806f4e3d-e409-4333-91fd-62a562fcc821.jpg" class="my_img" alt="Amisha Prajapati">
+        <p class="texts"><b>Hello, I am Amisha Prajapati.</b> <br>
+        I’m currently studying Cyber Security at Herald College Kathmandu, learning to protect the digital world one quiet step at a time. When I’m not surrounded by screens and codes, you’ll find me drifting into music, getting lost in films, or exploring new corners of the world. I love wandering through nature, chasing calm moments, and collecting the little things that make life feel beautiful.</p>
+    </section>
+
+    <section id="skills">
+        <h2 class="mid">MY SKILLS</h2>
+        <ul class="skills-container">
+            <li class="skill-card">HTML & CSS</li>
+            <li class="skill-card">JavaScript</li>
+            <li class="skill-card">Python</li>
+            <li class="skill-card">Networking Basics</li>
+            <li class="skill-card">Wireshark Analysis</li>
+            <li class="skill-card">SQL Database</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2 class="mid">MY PROJECT</h2>
+        <img src="a.png" class="img" alt="Weather App Project">
+        <p class="texts">This is a project on weather app that I created. This project allows the user to search any city's weather condition including the humidity and wind speed. This project's main aim is to learn about the basics of HTML, CSS, JavaScript and PHP.</p>
+    </section>
+
+    <section id="contact">
+        <h2 class="mid">CONTACT ME</h2>
+        <form id="contact-form">
+            <label for="name">Name:</label>
+            <input id="name" type="text" placeholder="Enter your name">
+
+            <label for="email">Email:</label>
+            <input id="email" type="email" placeholder="Enter your email">
+
+            <label for="feedback">Feedback:</label>
+            <textarea id="feedback" placeholder="Enter your feedback"></textarea>
+
+            <button class="btn" type="submit">Submit</button>
+            <p id="message"></p>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 Amisha Prajapati. All rights reserved.</p>
+</footer>
+
+<script src=script.js></script>
+
+</body>
+</html>
